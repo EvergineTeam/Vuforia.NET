@@ -7,6 +7,9 @@ This binding is generated from the Vuforia Engine SDK release v11.4.4.
 [![CD](https://github.com/EvergineTeam/Vuforia.NET/actions/workflows/CD.yml/badge.svg)](https://github.com/EvergineTeam/Vuforia.NET/actions/workflows/CD.yml)
 [![Nuget](https://img.shields.io/nuget/v/Evergine.Bindings.Vuforia?logo=nuget)](https://www.nuget.org/packages/Evergine.Bindings.Vuforia)
 
+> Targets .NET 11 (`net11.0`). On .NET 10, stay on `Evergine.Bindings.Vuforia` 2026.8.26.14, the last version built for it.
+> .NET 11 apps need iOS 15.0 or later (built with Xcode 27.2) and Android API 24 or later.
+
 ## Purpose
 
 Vuforia Engine is a comprehensive AR development platform that enables developers to build augmented reality experiences for mobile, headsets, and mixed reality devices. These .NET bindings provide direct P/Invoke access to the native Vuforia Engine C API, enabling integration with Evergine and other .NET applications.
