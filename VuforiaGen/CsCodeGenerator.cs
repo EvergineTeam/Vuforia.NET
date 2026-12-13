@@ -550,12 +550,12 @@ namespace VuforiaGen
 		// through to null and were declared unconditionally. That put four ARKit imports --
 		// vuPlatformiOSConfigDefault, vuPlatformControllerGetARKitInfo,
 		// vuPlatformControllerSetARKitConfig and vuEngineConfigSetAddPlatformiOSConfig --
-		// into the net10.0 target, which is the one that runs on Android, where
+		// into the net11.0 target, which is the one that runs on Android, where
 		// libVuforiaEngine.so does not export them. They compile and would throw
 		// EntryPointNotFoundException on the first call.
 		//
 		// Expressed as !__IOS__ / __IOS__ rather than __ANDROID__ / __IOS__ because the
-		// package targets net10.0 and net10.0-ios: __IOS__ is defined for the second, and
+		// package targets net11.0 and net11.0-ios: __IOS__ is defined for the second, and
 		// the first is where Android lives.
 		// Written as a switch with the two arms side by side because the guards they return
 		// differ by exactly one character -- "__IOS__" and "!__IOS__" -- and as two separate
@@ -567,9 +567,9 @@ namespace VuforiaGen
 
 			return platforms.Single() switch
 			{
-				// compiled into net10.0-ios only
+				// compiled into net11.0-ios only
 				"iOS" => "__IOS__",
-				// compiled into net10.0 only, which is the target that runs on Android
+				// compiled into net11.0 only, which is the target that runs on Android
 				"Android" => "!__IOS__",
 				_ => null,
 			};
